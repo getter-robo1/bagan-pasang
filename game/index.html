@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bagan &amp; Pasang — Memancing di Muara Nusantara</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="stage">
+  <header id="topbar">
+    <div id="brand">
+      <h1>Bagan <span class="amp">&amp;</span> Pasang</h1>
+      <p id="tagline">28 spesies &middot; 6 spot muara &middot; pasang surut &amp; cuaca</p>
+    </div>
+    <div id="dayclock" class="topstat">
+      <span class="statlabel">Hari ke-<b id="stat-day">7</b></span>
+      <span id="stat-clock">16.40</span>
+      <span id="stat-phase">Senja</span>
+    </div>
+    <div id="conditions" class="topstat">
+      <span id="stat-tide">Pasang naik</span>
+      <span id="stat-weather">Cerah berangin</span>
+    </div>
+    <div id="wallet" class="topstat">
+      <span class="statlabel">Koin</span>
+      <span id="stat-coins">1.240</span>
+    </div>
+    <div id="catchcounter" class="topstat">
+      <span class="statlabel">Tangkapan hari ini &middot; catch</span>
+      <span id="stat-catches">4 ekor &middot; 6,8 kg</span>
+    </div>
+  </header>
+
+  <aside id="leftpanel">
+    <h2>Spot memancing</h2>
+    <div id="spotlist"></div>
+    <h2>Waktu</h2>
+    <div id="timelist" class="segmented"></div>
+    <div id="spotnote"></div>
+  </aside>
+
+  <main id="pondwrap">
+    <canvas id="pond" width="736" height="528"></canvas>
+    <div id="banner"></div>
+    <div id="catchcard"></div>
+    <div id="overlay"></div>
+  </main>
+
+  <aside id="rightpanel">
+    <h2>Hasil hari ini <span class="gloss">today's log</span></h2>
+    <div id="daytotals"></div>
+    <ol id="catchlog"></ol>
+    <div id="lastcatch"></div>
+    <div id="albumsnippet"></div>
+    <h2>Quest hari ini</h2>
+    <div id="questbox"></div>
+  </aside>
+
+  <footer id="bottombar">
+    <div id="gearbox">
+      <span class="statlabel">Joran &middot; rod</span>
+      <span id="stat-rod">Karbon Ringan</span>
+      <span id="stat-line">tali 12 kg</span>
+    </div>
+    <div id="baitbox">
+      <span class="statlabel">Umpan &middot; bait</span>
+      <div id="baitlist"></div>
+    </div>
+    <div id="actionbox">
+      <div id="meterwrap"><div id="meterfill"></div><div id="meterzone"></div></div>
+      <div id="hint">Tahan SPASI untuk mengayun, lepas untuk melempar</div>
+    </div>
+    <div id="menubox">
+      <button id="btn-shop" type="button">Toko <span class="gloss">shop</span></button>
+      <button id="btn-album" type="button">Album <span id="albumcount">12/28</span></button>
+      <button id="btn-sleep" type="button">Tidur &rarr; hari esok</button>
+    </div>
+  </footer>
+</div>
+<script src="js/species-data.js"></script>
+<script src="js/spots-and-weather.js"></script>
+<script src="js/game-state.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/render-fish.js"></script>
+<script src="js/render-scene.js"></script>
+<script src="js/casting.js"></script>
+<script src="js/reeling.js"></script>
+<script src="js/shop-and-log.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
